@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>École Atlas — Formations Professionnelles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="#">
+        <span class="logo-mark">A</span>
+        <span>École Atlas</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Ouvrir le menu">
+      <label for="nav-toggle" class="burger" aria-hidden="true"><span></span><span></span><span></span></label>
+
+      <nav class="main-nav">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#blog">Blog</a>
+        <a href="#formations">Formations</a>
+        <a href="#inscription">Inscription</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="btn btn-small" href="#inscription">S'inscrire</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="accueil" class="hero section-pad">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Apprendre un métier au Maroc</p>
+          <h1>Construisez votre avenir avec une formation professionnelle concrète.</h1>
+          <p class="hero-text">
+            Développez des compétences recherchées en informatique, gestion, langues, sécurité, design et métiers pratiques avec des programmes adaptés aux débutants et aux professionnels.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#formations">Voir les formations</a>
+            <a class="btn btn-outline" href="#inscription">Commencer maintenant</a>
+          </div>
+        </div>
+
+        <div class="hero-media" aria-label="Étudiants en formation">
+          <div class="photo-card photo-main"></div>
+          <div class="photo-card photo-float">
+            <strong>+20</strong>
+            <span>Formations disponibles</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS / CATEGORIES -->
+    <section class="stats-section">
+      <div class="container stats-grid">
+        <article class="stat-card"><span>01</span><strong>Formation continue</strong><small>12 classes</small></article>
+        <article class="stat-card"><span>02</span><strong>Certifiante</strong><small>4 classes</small></article>
+        <article class="stat-card"><span>03</span><strong>Diplômante</strong><small>7 classes</small></article>
+        <article class="stat-card"><span>04</span><strong>Métiers</strong><small>7 parcours</small></article>
+        <article class="stat-card"><span>05</span><strong>Langues</strong><small>3 classes</small></article>
+        <article class="stat-card"><span>06</span><strong>Entreprises</strong><small>106 sessions</small></article>
+      </div>
+    </section>
+
+    <!-- ABOUT / FEATURES -->
+    <section id="apropos" class="about section-pad">
+      <div class="container about-grid">
+        <div class="about-images">
+          <div class="about-img img-one"></div>
+          <div class="about-img img-two"></div>
+        </div>
+        <div class="about-content">
+          <p class="eyebrow">Pourquoi nous choisir</p>
+          <h2>Des formations encadrées par des experts et pensées pour le marché du travail.</h2>
+          <p>
+            Nos programmes combinent théorie, pratique, projets guidés et accompagnement pour aider chaque étudiant à gagner une compétence utile et monétisable.
+          </p>
+          <div class="feature-list">
+            <div><span>✓</span><p><strong>Programmes pratiques</strong><br>Objectifs clairs, exercices et cas réels.</p></div>
+            <div><span>✓</span><p><strong>Formateurs expérimentés</strong><br>Accompagnement par des professionnels.</p></div>
+            <div><span>✓</span><p><strong>Certificats & orientation</strong><br>Un parcours clair vers l’emploi ou l’entrepreneuriat.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMATIONS -->
+    <section id="formations" class="courses section-pad section-soft">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Nos formations</p>
+          <h2>Choisissez le parcours qui correspond à votre objectif.</h2>
+          <p>Une grille inspirée d’un site d’école : cartes, durée, groupes, avis, formateur et bouton d’inscription.</p>
+        </div>
+
+        <div class="course-grid">
+          <article class="course-card">
+            <div class="course-img course-1"></div>
+            <div class="course-body">
+              <h3>Développement Web</h3>
+              <ul><li>2 groupes</li><li>10 mois</li><li>5.0 avis</li></ul>
+              <div class="course-bottom"><span>Formateur Atlas</span><a href="#inscription">S'inscrire</a></div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-img course-2"></div>
+            <div class="course-body">
+              <h3>Management & Gestion PME</h3>
+              <ul><li>2 groupes</li><li>10 mois</li><li>5.0 avis</li></ul>
+              <div class="course-bottom"><span>Formateur Atlas</span><a href="#inscription">S'inscrire</a></div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-img course-3"></div>
+            <div class="course-body">
+              <h3>Hygiène, Sécurité & Environnement</h3>
+              <ul><li>12 groupes</li><li>3 mois</li><li>5.0 avis</li></ul>
+              <div class="course-bottom"><span>Expert HSE</span><a href="#inscription">S'inscrire</a></div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-img course-4"></div>
+            <div class="course-body">
+              <h3>Centres d'appel</h3>
+              <ul><li>6 groupes</li><li>30 jours</li><li>4.7 avis</li></ul>
+              <div class="course-bottom"><span>Coach métier</span><a href="#inscription">S'inscrire</a></div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-img course-5"></div>
+            <div class="course-body">
+              <h3>Maintenance PC & Réseaux</h3>
+              <ul><li>8 groupes</li><li>2 mois</li><li>4.9 avis</li></ul>
+              <div class="course-bottom"><span>Technicien expert</span><a href="#inscription">S'inscrire</a></div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-img course-6"></div>
+            <div class="course-body">
+              <h3>Community Management</h3>
+              <ul><li>2 groupes</li><li>3 mois</li><li>4.7 avis</li></ul>
+              <div class="course-bottom"><span>Consultant digital</span><a href="#inscription">S'inscrire</a></div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-img course-7"></div>
+            <div class="course-body">
+              <h3>Secrétariat administratif</h3>
+              <ul><li>8 groupes</li><li>3 mois</li><li>4.9 avis</li></ul>
+              <div class="course-bottom"><span>Assistante senior</span><a href="#inscription">S'inscrire</a></div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-img course-8"></div>
+            <div class="course-body">
+              <h3>Photoshop & Illustrator</h3>
+              <ul><li>8 groupes</li><li>5 semaines</li><li>4.9 avis</li></ul>
+              <div class="course-bottom"><span>Designer</span><a href="#inscription">S'inscrire</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOCIAL -->
+    <section class="social section-pad">
+      <div class="container">
+        <div class="section-head compact">
+          <p class="eyebrow">Nos réseaux sociaux</p>
+          <h2>Suivez l’école et découvrez les nouveautés.</h2>
+        </div>
+        <div class="social-grid">
+          <a href="#" class="social-card"><span>f</span><strong>Page Facebook</strong></a>
+          <a href="#" class="social-card"><span>◎</span><strong>Page Instagram</strong></a>
+          <a href="#" class="social-card"><span>▶</span><strong>Chaîne YouTube</strong></a>
+          <a href="#" class="social-card"><span>♪</span><strong>Page TikTok</strong></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA DREAM -->
+    <section class="big-cta section-pad section-dark">
+      <div class="container cta-grid">
+        <div>
+          <p class="eyebrow light">Passez à l’action</p>
+          <h2>Transformez votre envie d’apprendre en compétence réelle.</h2>
+          <p>
+            Choisissez une formation, réservez votre place et commencez un parcours clair vers un métier ou une évolution professionnelle.
+          </p>
+          <a class="btn btn-light" href="#inscription">Demander une inscription</a>
+        </div>
+        <div class="cta-photo"></div>
+      </div>
+    </section>
+
+    <!-- TRAINERS -->
+    <section class="trainers section-pad">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Nos formateurs</p>
+          <h2>Une équipe pédagogique orientée résultats.</h2>
+        </div>
+        <div class="trainer-grid">
+          <article class="trainer-card"><div class="avatar av1"></div><h3>Mr Karim</h3><p>Formateur électronique, 20+ ans d’expérience.</p><small>Facebook · Twitter · YouTube</small></article>
+          <article class="trainer-card"><div class="avatar av2"></div><h3>Mr Rachid</h3><p>Expert HSE et sécurité industrielle.</p><small>Facebook · Twitter · YouTube</small></article>
+          <article class="trainer-card"><div class="avatar av3"></div><h3>Mme Salma</h3><p>Assistante de direction et formatrice bureautique.</p><small>Facebook · Twitter · YouTube</small></article>
+          <article class="trainer-card"><div class="avatar av4"></div><h3>Mr Youssef</h3><p>Développeur et formateur programmation.</p><small>Facebook · Twitter · YouTube</small></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARABIC BEGINNER CTA -->
+    <section class="arabic-cta section-pad section-soft">
+      <div class="container arabic-grid">
+        <div class="arabic-box" dir="rtl">
+          <h2>مبتدئ ومشتت ولا تعرف من أين تبدأ؟</h2>
+          <p>
+            اختر حرفة عملية يمكنك تعلمها خطوة بخطوة، سواء في إصلاح الأجهزة، الأمن الخاص، السكرتارية أو مهارات الحاسوب.
+          </p>
+          <a class="btn" href="#formations">ابدأ الآن</a>
+        </div>
+        <div class="arabic-photo"></div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials section-pad">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Témoignages</p>
+          <h2>Ce que disent nos anciens étudiants.</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card"><div class="stars">★★★★★</div><p>La formation m’a donné une méthode claire, des exercices pratiques et une vraie confiance pour commencer dans mon domaine.</p><div><strong>Hassania G.</strong><span>Animatrice HSE</span></div></article>
+          <article class="testimonial-card"><div class="stars">★★★★★</div><p>Les cours étaient bien structurés et les projets m’ont aidé à comprendre comment créer un site professionnel.</p><div><strong>Alaoui M.</strong><span>Développeur junior</span></div></article>
+          <article class="testimonial-card"><div class="stars">★★★★★</div><p>J’ai appris les bases du métier et j’ai pu améliorer mon CV avec une compétence concrète.</p><div><strong>Fatima A.</strong><span>Stagiaire</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section id="blog" class="blog section-pad section-soft">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Blog</p>
+          <h2>Actualités et nouvelles formations.</h2>
+        </div>
+        <div class="blog-grid">
+          <article class="post-card"><div class="post-img post1"></div><span>Formation</span><h3>Formation digitale intensive pour débutants</h3><a href="#">Lire plus →</a></article>
+          <article class="post-card"><div class="post-img post2"></div><span>Formation</span><h3>Devenir développeur fullstack en quelques mois</h3><a href="#">Lire plus →</a></article>
+          <article class="post-card"><div class="post-img post3"></div><span>Conseils</span><h3>Comment choisir une formation professionnelle</h3><a href="#">Lire plus →</a></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery section-pad">
+      <div class="container">
+        <div class="section-head compact">
+          <p class="eyebrow">Galerie</p>
+          <h2>Moments de formation.</h2>
+        </div>
+        <div class="gallery-grid">
+          <div></div><div></div><div></div><div></div><div></div><div></div>
+          <div></div><div></div><div></div><div></div><div></div><div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter section-pad section-dark">
+      <div class="container newsletter-wrap">
+        <div>
+          <p class="eyebrow light">Newsletter</p>
+          <h2>Recevez les dernières nouvelles et prochaines sessions.</h2>
+        </div>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Votre email" required>
+          <button class="btn btn-light" type="submit">Commencer ici</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- INSCRIPTION FORM -->
+    <section id="inscription" class="signup section-pad">
+      <div class="container signup-grid">
+        <div>
+          <p class="eyebrow">Inscription</p>
+          <h2>Inscrivez-vous maintenant</h2>
+          <p>Remplissez ce formulaire et notre équipe vous contactera pour confirmer votre choix de formation.</p>
+        </div>
+        <form class="signup-form">
+          <input type="text" placeholder="Nom et prénom" required>
+          <input type="tel" placeholder="Téléphone" required>
+          <input type="email" placeholder="Email" required>
+          <select required>
+            <option value="">Choisissez une formation</option>
+            <option>Développement Web</option>
+            <option>Management & Gestion PME</option>
+            <option>HSE</option>
+            <option>Community Management</option>
+            <option>Secrétariat administratif</option>
+            <option>Photoshop & Illustrator</option>
+          </select>
+          <button class="btn" type="submit">Envoyer ma demande</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo footer-logo" href="#"><span class="logo-mark">A</span><span>École Atlas</span></a>
+        <p>École de formation professionnelle. Remplacez ce texte par votre autorisation, adresse et description officielle.</p>
+      </div>
+      <div>
+        <h4>À propos</h4>
+        <a href="#apropos">Qui sommes-nous</a>
+        <a href="#">Notre histoire</a>
+        <a href="#">Galerie photos</a>
+        <a href="#">Recrutement</a>
+      </div>
+      <div>
+        <h4>Formations</h4>
+        <a href="#formations">Diplômante</a>
+        <a href="#formations">Certifiante</a>
+        <a href="#formations">Continue</a>
+        <a href="#formations">Entreprise</a>
+      </div>
+      <div>
+        <h4>Contactez-nous</h4>
+        <a href="mailto:contact@example.com">contact@example.com</a>
+        <p>Adresse de votre école</p>
+        <p>+212 6 00 00 00 00</p>
+      </div>
+    </div>
+    <div class="container copyright">© 2026 École Atlas. Tous droits réservés.</div>
+  </footer>
+</body>
+</html>
